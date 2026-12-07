@@ -1,6 +1,6 @@
 # SafeWalk 🚶‍♂️🌙
 
-**Campus safety routing for ASU Tempe — walking routes scored by how safe they are, not just how fast.**
+**Campus safety routing for ASU Tempe, walking routes scored by how safe they are, not just how fast.**
 
 🔗 **[Try it live → safe-walk-two.vercel.app](https://safe-walk-two.vercel.app)**
 
