@@ -14,11 +14,11 @@ Most map apps route you the *fastest* way. SafeWalk routes you the *safest* way 
 weighing community-reported hazards and night-time lighting, then scoring every
 route from 0–100.
 
-- 🗺️ **Safety-scored routes** — pick a start and destination, get a route scored 0–100
-- ⚠️ **Community hazard reports** — anyone can flag a hazard (broken lighting, construction, etc.)
-- ✅ **Trust-weighted verification** — reports are confirmed or de-weighted by other users, with no accounts required
-- 🌙 **Night mode** — lighting-aware scoring penalizes poorly-lit stretches after dark
-- 🔗 **Route sharing + safe-arrival** — share a route and confirm you got there
+- 🗺️ **Safety-scored routes**: pick a start and destination, get a route scored 0–100
+- ⚠️ **Community hazard reports**: anyone can flag a hazard (broken lighting, construction, etc.)
+- ✅ **Trust-weighted verification**: reports are confirmed or de-weighted by other users, with no accounts required
+- 🌙 **Night mode**: lighting-aware scoring penalizes poorly-lit stretches after dark
+- 🔗 **Route sharing + safe-arrival**: share a route and confirm you got there
 
 ## How it's built
 
@@ -45,11 +45,11 @@ route from 0–100.
 ```
 
 A few decisions I'm proud of:
-- **Pure-function scoring service** — route safety is computed by a side-effect-free
+- **Pure-function scoring service**: route safety is computed by a side-effect-free
   scorer, which made it trivial to unit-test and reason about.
-- **Anonymous trust layer** — hazard reports are deduplicated and verified by
+- **Anonymous trust layer**: hazard reports are deduplicated and verified by
   anonymous device IDs, so the community can self-correct without anyone signing up.
-- **Lighting-aware scoring** — routes are densified into segments so poorly-lit
+- **Lighting-aware scoring**: routes are densified into segments so poorly-lit
   stretches can be penalized individually at night.
 
 ## Engineering notes
